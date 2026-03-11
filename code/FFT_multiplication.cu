@@ -559,7 +559,7 @@ int main()
     cout<<"A = "<<a;
     cout<<"B = "<<b;
     cout<<"A * B = "<<multiplier.mult(a, b)<<endl;
-    /*
+    
     std::vector<int> fa(N);
     std::generate(fa.begin(), fa.end(), std::rand);
     std::vector<int> fb(N);
@@ -592,6 +592,6 @@ int main()
         cout << " " << (result_parallel == result_sequential) << endl;
         cout << endl;
     }
-    */
+    
     return 0;
 }
